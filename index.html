@@ -50,14 +50,14 @@ p{margin:0 0 1em}
 /* header */
 header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .hd{display:flex;align-items:center;gap:16px;min-height:64px;padding-inline:max(5vw,16px);max-width:calc(1180px + 10vw);margin-inline:auto}
-.logo{font-weight:900;font-size:18px;text-decoration:none;white-space:nowrap}
+.logo{flex:none;font-weight:900;font-size:18px;text-decoration:none;white-space:nowrap}
 .logo b{color:var(--pink)}
 @media(max-width:420px){.logo{font-size:16px}}
-nav.menu{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav.menu{display:flex;min-width:0;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav.menu a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:10px 10px;border-radius:8px}
 nav.menu a:hover{background:var(--soft);color:var(--pinkd)}
 .hd .cta{flex:none;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px}
-@media(max-width:900px){.hd{flex-wrap:wrap;gap:0 12px}nav.menu{order:3;width:100%;margin:0 -10px;padding-bottom:6px}.hd .cta{margin-left:auto}}
+@media(max-width:900px){.hd{flex-wrap:wrap;gap:0 12px;padding-top:8px}nav.menu{order:3;width:100%;margin:0 -10px;padding-bottom:6px}.hd .cta{margin-left:auto}}
 
 /* hero */
 .hero{background:var(--pink);color:#fff;padding-block:clamp(40px,6vw,80px) 0;overflow:hidden}
