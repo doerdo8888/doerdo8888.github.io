@@ -82,8 +82,8 @@ nav.menu a:hover{background:var(--soft);color:var(--pinkd)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .art{align-self:end}
 .art svg{display:block;width:100%;height:auto}
-@media(max-width:800px){.hero .in{grid-template-columns:minmax(0,1fr)}.art{order:2;margin-inline:-4vw}.btns{padding-bottom:8px}}
-@media(max-width:420px){.facts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.hero .in{grid-template-columns:minmax(0,1fr)}.art{display:none}.btns{padding-bottom:8px}}
+@media(max-width:420px){.facts{margin:18px 0}.facts div{padding:10px 8px}.facts b{font-size:19px}.facts span{font-size:12px;line-height:1.35}}
 
 /* strengths */
 .str{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:32px}
@@ -330,6 +330,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
 .rv footer{font-size:13px;color:var(--sub)}
 @media (max-width:700px){.rvgal{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<script>if('scrollRestoration' in history)history.scrollRestoration='manual'</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -338,7 +339,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
   <a class="logo" href="#top">내포 삼성영어셀레나 <b>보성학원</b></a>
   <a class="cta" href="#contact">상담 신청</a>
   <nav class="menu" aria-label="주요 메뉴">
-   <a href="#star">스피킹·에세이</a><a href="#about">학원 소개</a><a href="#director">원장 소개</a><a href="#curriculum">교육과정</a><a href="#middle">중등부</a><a href="#manage">수업·관리</a><a href="#video">영상</a><a href="#fees">수강료·시간</a><a href="#results">성과</a><a href="#events">이벤트</a><a href="#faq">FAQ</a><a href="#contact">오시는 길</a>
+   <a href="#reviews">학부모 후기</a><a href="#star">스피킹·에세이</a><a href="#about">학원 소개</a><a href="#director">원장 소개</a><a href="#curriculum">교육과정</a><a href="#middle">중등부</a><a href="#manage">수업·관리</a><a href="#video">영상</a><a href="#fees">수강료·시간</a><a href="#results">성과</a><a href="#events">이벤트</a><a href="#faq">FAQ</a><a href="#contact">오시는 길</a>
   </nav>
  </div>
 </header>
@@ -408,6 +409,22 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
     </g>
    </svg>
   </div>
+ </div>
+</section>
+
+<section class="band" id="reviews">
+ <div class="in">
+  <span class="tag">학부모님이 직접 남긴 이야기</span>
+  <h2>학부모 후기</h2>
+  <p class="rvsum">네이버 플레이스에 학부모님들이 직접 남긴 영수증 인증 리뷰입니다. 모두 <b>“맞춤 지도를 잘해줘요”</b>를 선택해 주셨어요.</p>
+  <div class="rvgal">
+   <figure><img src="img/rv_toeca.jpg" width="630" height="785" loading="lazy" alt="TOECA 영어실용능력평가 100점 인증서를 든 학생"><figcaption>TOECA 100점</figcaption></figure>
+   <figure><img src="img/rv_medal.jpg" width="475" height="592" loading="lazy" alt="청크 올림픽 금메달과 100점 시험지를 든 학생"><figcaption>청크 올림픽 금메달</figcaption></figure>
+   <figure><img src="img/rv_checkup.jpg" width="630" height="629" loading="lazy" alt="Basic Bridge 체크업 시험지와 수료증"><figcaption>체크업·수료증</figcaption></figure>
+   <figure><img src="img/rv_mini.jpg" width="630" height="787" loading="lazy" alt="Mini Check-Up 100점 시험지를 든 학생"><figcaption>Mini Check-Up 100점</figcaption></figure>
+  </div>
+  <div class="rvs"><blockquote class="rv"><p>초등입학 후 꾸준히 다니고있는 셀레나입니다! 아이도 영어에 흥미를갖고 지루해하지않고 선생님들께서도 세심히 지도해주셔서 믿고 보내요.</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.12</footer></blockquote><blockquote class="rv"><p>선생님께서 아이의 부족한 점을 꼼꼼하게 다잡아주시고, 학원 학습 상황도 상세히 알려주셔서 마음 놓고 맡기고 있습니다.</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.9</footer></blockquote><blockquote class="rv"><p>학생관리가 잘 되고 수업이 체계적이에요. 아이가 좋아합니다! ^^</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.4</footer></blockquote><blockquote class="rv"><p>아이 스스로 공부하는 습관 잡아주기에 삼성영어셀레나만한 곳이 없네요! 꾸준히 학습하는 시스템이라 그런지 영어를 대하는 태도가 확실히 달라졌어요. 기초부터 탄탄하게 잡아주셔서 대만족입니다!</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.2</footer></blockquote><blockquote class="rv"><p>자기주도학습으로 자신감이 붙으니까 영어 시험때 좋은 결과가 나오네요~</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.1</footer></blockquote><blockquote class="rv"><p>나날이 성장중입니다. 열심히 가르쳐 주신 덕분에 레벨도 쑥쑥 올라가네요~ 노력한만큼 성취감도 높아 아이도 즐겁게 공부하고 있습니다. 즐겁게 공부하기가 쉽지 않은데 선생님께서 수위 조절을 잘 해주시는 것 같아요. 다른 아이들보다 늦게 학원을 다니기 시작해서 불안한 마음이 없지 않아 있었는데 그런 마음이 싹 사라졌네요. 앞으로도 잘 부탁드립니다^^</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.1</footer></blockquote><blockquote class="rv"><p>보성학원 3년차입니다. 선생님이 너무 열정적이시고, 아이들 수준과 눈높이에 맞춰 지도해주십니다.</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.12</footer></blockquote><blockquote class="rv"><p>짝짝짝~ 매일 빠지지 않고 열심히 하더니 토이카 테스트에서 백점을 맞아왔네요. 뿌듯하고 기특합니다. 재미있어하는 건 말할 것도 없고 점점 영어에 자신감도 채워지는 것 같습니다. 요즘 문법을 어려워하는 것 같은데 재미있게 가르쳐주시는 선생님들이 계시니 그것도 잘 해내리라 믿어요.</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.10</footer></blockquote><blockquote class="rv"><p>다른 영어 학원은 갈 수 없다며 매일매일 열심히 하고 있습니다. 그만큼 즐겁게 공부하고 있다는 거겠죠? 즐겁게 공부하는 것만큼 효과 좋은 게 또 있을까요? 지루해하지 않고 집에서도 스스로 학습하며 자신감도 점점 느는 중입니다. 덩달아 저도 같이 응원하게 되네요^^ 영어 자신감을 길러줄 수 있는 학원 찾으신다면 셀레나로 오세요~</p><footer>학부모 · 네이버 영수증 리뷰</footer></blockquote><blockquote class="rv"><p>나날이 성장하고 있는 중입니다. 방학인데도 쉬지 않고 즐겁게 공부하는 모습이 예쁘네요~ 매일 등원하여 듣기, 쓰기, 말하기를 모두 한다는 게 장점인 것 같습니다. 요즘에는 집에서도 매일 복습할 수 있도록 어플로 공부하도록 도와주십니다. 매번 새로운 공부방법을 연구하시는 원장님 최고입니다. 개인적으로 영어는 매일 해야 도움이 될 것 같다고 생각하는 사람으로서 아주 만족하며 보내고 있습니다. 영어학원 고민이시라면 셀레나로 오세요~</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.8</footer></blockquote><blockquote class="rv"><p>청크 올림픽을 하면서 진짜 금메달은 아니지만 시험볼때마다 100점 맞아서 금메달이라고 받아오고 성취감도 느끼며 뿌듯해 하는 모습을 보니 보기 좋더라구요♡ 토이카 시험도 처음 보는 건데 노력하며 응시하면서 배우고 성장해 나가는 모습을 보면 보기 좋았어요~ 영어 공부를 재미있게 할 수 있도록 지도해주시는 원장님 감사합니다^^</p><footer>학부모 · 네이버 영수증 리뷰</footer></blockquote><blockquote class="rv"><p>문법을 시작하고 나서 처음에는 어려워 했지만 차츰차츰 잘 해내고 있는 모습이 기특해요^^ 항상 부족한 부분을 원장님이 세심하게 챙겨주셔서 실력이 쑥쑥 느는 거 같아요~ 매번 감사드립니다 원장님♡</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.8</footer></blockquote></div>
+  <p class="note">출처: 네이버 플레이스 영수증 리뷰 (작성자 닉네임은 생략, 내용은 원문 그대로이며 오탈자·띄어쓰기만 일부 정리). 사진은 학부모님이 리뷰에 올리신 사진입니다.</p>
  </div>
 </section>
 
@@ -708,16 +725,6 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
    <figure><img src="img/class_rooms.jpg" width="1400" height="700" loading="lazy" alt="자연광이 드는 두 교실"><figcaption><b>밝은 교실</b>큰 창으로 자연광이 드는 수업 공간</figcaption></figure>
    <figure><img src="img/class_pano.jpg" width="1400" height="560" loading="lazy" alt="정돈된 세 개의 학습 공간"><figcaption><b>학습 공간</b>수준별 수업을 위한 분리된 교실</figcaption></figure>
   </div>
-  <h3 style="margin-top:40px">학부모 후기</h3>
-  <p class="rvsum">네이버 플레이스에 학부모님들이 직접 남긴 영수증 인증 리뷰입니다. 모두 <b>“맞춤 지도를 잘해줘요”</b>를 선택해 주셨어요.</p>
-  <div class="rvgal">
-   <figure><img src="img/rv_toeca.jpg" width="630" height="785" loading="lazy" alt="TOECA 영어실용능력평가 100점 인증서를 든 학생"><figcaption>TOECA 100점</figcaption></figure>
-   <figure><img src="img/rv_medal.jpg" width="475" height="592" loading="lazy" alt="청크 올림픽 금메달과 100점 시험지를 든 학생"><figcaption>청크 올림픽 금메달</figcaption></figure>
-   <figure><img src="img/rv_checkup.jpg" width="630" height="629" loading="lazy" alt="Basic Bridge 체크업 시험지와 수료증"><figcaption>체크업·수료증</figcaption></figure>
-   <figure><img src="img/rv_mini.jpg" width="630" height="787" loading="lazy" alt="Mini Check-Up 100점 시험지를 든 학생"><figcaption>Mini Check-Up 100점</figcaption></figure>
-  </div>
-  <div class="rvs"><blockquote class="rv"><p>초등입학 후 꾸준히 다니고있는 셀레나입니다! 아이도 영어에 흥미를갖고 지루해하지않고 선생님들께서도 세심히 지도해주셔서 믿고 보내요.</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.12</footer></blockquote><blockquote class="rv"><p>선생님께서 아이의 부족한 점을 꼼꼼하게 다잡아주시고, 학원 학습 상황도 상세히 알려주셔서 마음 놓고 맡기고 있습니다.</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.9</footer></blockquote><blockquote class="rv"><p>학생관리가 잘 되고 수업이 체계적이에요. 아이가 좋아합니다! ^^</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.4</footer></blockquote><blockquote class="rv"><p>아이 스스로 공부하는 습관 잡아주기에 삼성영어셀레나만한 곳이 없네요! 꾸준히 학습하는 시스템이라 그런지 영어를 대하는 태도가 확실히 달라졌어요. 기초부터 탄탄하게 잡아주셔서 대만족입니다!</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.2</footer></blockquote><blockquote class="rv"><p>자기주도학습으로 자신감이 붙으니까 영어 시험때 좋은 결과가 나오네요~</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.1</footer></blockquote><blockquote class="rv"><p>나날이 성장중입니다. 열심히 가르쳐 주신 덕분에 레벨도 쑥쑥 올라가네요~ 노력한만큼 성취감도 높아 아이도 즐겁게 공부하고 있습니다. 즐겁게 공부하기가 쉽지 않은데 선생님께서 수위 조절을 잘 해주시는 것 같아요. 다른 아이들보다 늦게 학원을 다니기 시작해서 불안한 마음이 없지 않아 있었는데 그런 마음이 싹 사라졌네요. 앞으로도 잘 부탁드립니다^^</p><footer>학부모 · 네이버 영수증 리뷰 · 2026.1</footer></blockquote><blockquote class="rv"><p>보성학원 3년차입니다. 선생님이 너무 열정적이시고, 아이들 수준과 눈높이에 맞춰 지도해주십니다.</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.12</footer></blockquote><blockquote class="rv"><p>짝짝짝~ 매일 빠지지 않고 열심히 하더니 토이카 테스트에서 백점을 맞아왔네요. 뿌듯하고 기특합니다. 재미있어하는 건 말할 것도 없고 점점 영어에 자신감도 채워지는 것 같습니다. 요즘 문법을 어려워하는 것 같은데 재미있게 가르쳐주시는 선생님들이 계시니 그것도 잘 해내리라 믿어요.</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.10</footer></blockquote><blockquote class="rv"><p>다른 영어 학원은 갈 수 없다며 매일매일 열심히 하고 있습니다. 그만큼 즐겁게 공부하고 있다는 거겠죠? 즐겁게 공부하는 것만큼 효과 좋은 게 또 있을까요? 지루해하지 않고 집에서도 스스로 학습하며 자신감도 점점 느는 중입니다. 덩달아 저도 같이 응원하게 되네요^^ 영어 자신감을 길러줄 수 있는 학원 찾으신다면 셀레나로 오세요~</p><footer>학부모 · 네이버 영수증 리뷰</footer></blockquote><blockquote class="rv"><p>나날이 성장하고 있는 중입니다. 방학인데도 쉬지 않고 즐겁게 공부하는 모습이 예쁘네요~ 매일 등원하여 듣기, 쓰기, 말하기를 모두 한다는 게 장점인 것 같습니다. 요즘에는 집에서도 매일 복습할 수 있도록 어플로 공부하도록 도와주십니다. 매번 새로운 공부방법을 연구하시는 원장님 최고입니다. 개인적으로 영어는 매일 해야 도움이 될 것 같다고 생각하는 사람으로서 아주 만족하며 보내고 있습니다. 영어학원 고민이시라면 셀레나로 오세요~</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.8</footer></blockquote><blockquote class="rv"><p>청크 올림픽을 하면서 진짜 금메달은 아니지만 시험볼때마다 100점 맞아서 금메달이라고 받아오고 성취감도 느끼며 뿌듯해 하는 모습을 보니 보기 좋더라구요♡ 토이카 시험도 처음 보는 건데 노력하며 응시하면서 배우고 성장해 나가는 모습을 보면 보기 좋았어요~ 영어 공부를 재미있게 할 수 있도록 지도해주시는 원장님 감사합니다^^</p><footer>학부모 · 네이버 영수증 리뷰</footer></blockquote><blockquote class="rv"><p>문법을 시작하고 나서 처음에는 어려워 했지만 차츰차츰 잘 해내고 있는 모습이 기특해요^^ 항상 부족한 부분을 원장님이 세심하게 챙겨주셔서 실력이 쑥쑥 느는 거 같아요~ 매번 감사드립니다 원장님♡</p><footer>학부모 · 네이버 영수증 리뷰 · 2025.8</footer></blockquote></div>
-  <p class="note">출처: 네이버 플레이스 영수증 리뷰 (작성자 닉네임은 생략, 내용은 원문 그대로이며 오탈자·띄어쓰기만 일부 정리). 사진은 학부모님이 리뷰에 올리신 사진입니다.</p>
  </div>
 </section>
 
